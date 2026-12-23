@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/Code Party_ a stickman coding board game.html"
+    }
+  ]
+}
